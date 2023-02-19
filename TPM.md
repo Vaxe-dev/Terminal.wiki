@@ -1,5 +1,7 @@
 # Terminal Plugin Manager
 Terminal's plugins and extensions manager.
+### List of approved plugins
+A list of top-level approved plugins can be found [here](https://github.com/Vaxe-dev/plugins-for-terminal).
 ## What is a plugin?
 A plugin is an add-on to the terminal that allows you to add a command/style/script.
 ## How to add a plugin?
