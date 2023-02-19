@@ -7,9 +7,9 @@ A plugin is an add-on to the terminal that allows you to add a command/style/scr
 ## How to add a plugin?
 Using the command:
 ```
-tpm install [name]
+tpm install [URL]
 ```
-[name] - Plugin name
+[URL] - Plugin url to install.
 #### Options
 `--save` - To save the plug-ins in the browser storage for automatic download at each login. (Also saved in account if connected.)
 ## Security
