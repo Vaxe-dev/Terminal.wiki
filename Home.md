@@ -1,7 +1,7 @@
 # Welcome to the Terminal wiki!
-In this guide we will go over all the options available in this project.
+This guide will review all the options available in this project.
 ## So what is a "Terminal" anyway?
-Terminal is designed to be a community tool for performing network tests and getting help in all kinds of fields.
+The terminal is designed to be a community tool for performing network tests and getting help in various fields.
 ## What are the main things in the terminal?
 - Personal accounts
 - Plugin Manager
